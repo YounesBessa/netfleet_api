@@ -1,6 +1,6 @@
 {% extends 'base.html.twig' %}
 
-{% block title %}Hello HomeController!{% endblock %}
+{% block title %}NetFleet{% endblock %}
 
 {% block body %}
 <style>
@@ -17,10 +17,10 @@
 </div>
 {% for show in shows %}
     <div class="moviecard">
-    <img class="thumbnail" src="https://picsum.photos/200/200">
+    <img class="thumbnail" src="https://picsum.photos/seed/{{ show.id }}/200/200" alt="">
         <h1 class="movietitle">Title: {{ show.name }}</h1>
         <p class="synopsis">Synopsis: {{ show.synopsis }}</p>
-        <p class="date">Added on: {{ show.creationdate|date('d/m/Y') }}</p>
+        <p class="date">Added on: {{ show.creationDate|date('d/m/Y') }}</p>
     </div>
 {% endfor %}
 {% endblock %}

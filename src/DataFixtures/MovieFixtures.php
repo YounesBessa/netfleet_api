@@ -16,7 +16,7 @@ class MovieFixtures extends Fixture
                 ->setName('movie number' . $i)
                 ->setSynopsis('lorem ipsum synopsis for movie number' . $i)
                 ->setType($i % 2 === 0 ? 'movie' : 'series')
-                ->setCreationDate(new \DateTimeImmutable('now'));
+                ->setCreationDate(new \DateTime('now'));
             $manager->persist($movie);
         }
 
