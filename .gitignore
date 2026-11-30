@@ -18,3 +18,9 @@
 .phpunit.result.cache
 /phpunit.xml
 ###< symfony/phpunit-bridge ###
+
+# Local env, dependencies and OS files
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
